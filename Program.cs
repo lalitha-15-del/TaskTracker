@@ -36,6 +36,10 @@ app.MapGet("/tasks", () =>
 {
     return Results.Ok("Welcome to TaskTracker API");
 });
+app.MapGet("/tasks/status", () =>
+{
+    return Results.Ok("TaskTracker is running!");
+});
 app.Run();
 
 record WeatherForecast(DateOnly Date, int TemperatureC, string? Summary)
