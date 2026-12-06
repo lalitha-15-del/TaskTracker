@@ -32,7 +32,14 @@ app.MapGet("/weatherforecast", () =>
     return forecast;
 })
 .WithName("GetWeatherForecast");
-
+app.MapGet("/tasks", () =>
+{
+   return Results.Ok("TaskTracker API is running successfully!");
+});
+app.MapGet("/tasks/status", () =>
+{
+    return Results.Ok("TaskTracker is running!");
+});
 app.Run();
 
 record WeatherForecast(DateOnly Date, int TemperatureC, string? Summary)
