@@ -34,15 +34,11 @@ app.MapGet("/weatherforecast", () =>
 .WithName("GetWeatherForecast");
 app.MapGet("/tasks", () =>
 {
-<<<<<<< HEAD
    return Results.Ok("TaskTracker API is running successfully!");
 });
 app.MapGet("/tasks/status", () =>
 {
     return Results.Ok("TaskTracker is running!");
-=======
-    return Results.Ok("Welcome to TaskTracker - API is ready!");
->>>>>>> a949884 (update task api welcome message)
 });
 app.Run();
 
